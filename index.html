@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Promptica is a responsive prompt learning library for building better ChatGPT prompts.">
+    <title>Promptica | Learn ChatGPT Prompting</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Promptica home">
+        <span class="brand-mark" aria-hidden="true">P</span>
+        <span>Promptica</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#categories">Categories</a>
+        <a href="#library">Library</a>
+        <a href="#learn">Method</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-media" aria-hidden="true">
+          <img src="assets/promptica-hero.png" alt="">
+        </div>
+        <div class="hero-content">
+          <p class="eyebrow">Prompt learning, without the fog</p>
+          <h1 id="hero-title">Promptica</h1>
+          <p class="hero-copy">
+            A focused home for learning ChatGPT prompting through examples, reusable patterns,
+            difficulty levels, and copy-ready prompt starters.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#library">Explore prompts</a>
+            <a class="button secondary" href="#learn">Learn the framework</a>
+          </div>
+          <dl class="stats" aria-label="Promptica highlights">
+            <div>
+              <dt>36</dt>
+              <dd>prompt patterns</dd>
+            </div>
+            <div>
+              <dt>6</dt>
+              <dd>categories</dd>
+            </div>
+            <div>
+              <dt>3</dt>
+              <dd>difficulty levels</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="section intro" id="learn" aria-labelledby="learn-title">
+        <div class="section-heading">
+          <p class="eyebrow">The Promptica method</p>
+          <h2 id="learn-title">Build prompts that give ChatGPT a real job to do.</h2>
+        </div>
+        <div class="method-grid">
+          <article>
+            <span class="step">01</span>
+            <h3>Frame the role</h3>
+            <p>Name the expertise, context, and outcome so the model knows the standard it is working toward.</p>
+          </article>
+          <article>
+            <span class="step">02</span>
+            <h3>Add useful constraints</h3>
+            <p>Give format, tone, audience, limits, examples, and success criteria instead of asking broadly.</p>
+          </article>
+          <article>
+            <span class="step">03</span>
+            <h3>Iterate with signals</h3>
+            <p>Review the answer, identify what is missing, and ask for a sharper revision with concrete feedback.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="categories" aria-labelledby="categories-title">
+        <div class="section-heading split">
+          <div>
+            <p class="eyebrow">Categories</p>
+            <h2 id="categories-title">Pick the kind of thinking you need.</h2>
+          </div>
+          <p>
+            Each card filters the prompt library so learners can move from a goal to a working prompt quickly.
+          </p>
+        </div>
+        <div class="category-grid" id="categoryGrid"></div>
+      </section>
+
+      <section class="section library-section" id="library" aria-labelledby="library-title">
+        <div class="section-heading split">
+          <div>
+            <p class="eyebrow">Searchable library</p>
+            <h2 id="library-title">Copy, adapt, and learn from proven prompt shapes.</h2>
+          </div>
+          <p>
+            Search by task, category, or difficulty. Copy buttons include the full prompt text.
+          </p>
+        </div>
+
+        <div class="toolbar" role="search">
+          <label class="search-box">
+            <span class="sr-only">Search prompts</span>
+            <input id="searchInput" type="search" placeholder="Search prompts, tasks, or skills">
+          </label>
+          <div class="filter-row" aria-label="Prompt filters">
+            <button class="filter-button active" type="button" data-filter="All">All</button>
+            <button class="filter-button" type="button" data-filter="Beginner">Beginner</button>
+            <button class="filter-button" type="button" data-filter="Intermediate">Intermediate</button>
+            <button class="filter-button" type="button" data-filter="Advanced">Advanced</button>
+          </div>
+        </div>
+
+        <div class="results-meta" aria-live="polite">
+          <span id="resultsCount">0 prompts</span>
+          <button class="text-button" id="clearFilters" type="button">Reset filters</button>
+        </div>
+
+        <div class="prompt-grid" id="promptGrid"></div>
+        <div class="empty-state" id="emptyState" hidden>
+          <span aria-hidden="true">?</span>
+          <h3>No matching prompts</h3>
+          <p>Try a different keyword, difficulty, or category.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Promptica is static, fast, and ready for GitHub Pages.</p>
+      <a href="#top">Back to top</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
